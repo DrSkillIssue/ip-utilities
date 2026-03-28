@@ -1,0 +1,78 @@
+{
+  "name": "ip-utilities",
+  "version": "1.0.0",
+  "description": "IP address parsing, validation, and CIDR operations for TypeScript",
+  "license": "MIT",
+  "author": "DrSkillIssue",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DrSkillIssue/ip-utilities.git"
+  },
+  "homepage": "https://github.com/DrSkillIssue/ip-utilities",
+  "bugs": "https://github.com/DrSkillIssue/ip-utilities/issues",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ipv4": {
+      "types": "./dist/ipv4.d.ts",
+      "import": "./dist/ipv4.js"
+    },
+    "./ipv6": {
+      "types": "./dist/ipv6.d.ts",
+      "import": "./dist/ipv6.js"
+    },
+    "./cidr": {
+      "types": "./dist/cidr.d.ts",
+      "import": "./dist/cidr.js"
+    },
+    "./sort": {
+      "types": "./dist/sort.d.ts",
+      "import": "./dist/sort.js"
+    },
+    "./regex": {
+      "types": "./dist/regex.d.ts",
+      "import": "./dist/regex.js"
+    },
+    "./ranges": {
+      "types": "./dist/ranges.d.ts",
+      "import": "./dist/ranges.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "bench": "bun run test/bench/ip.bench.ts"
+  },
+  "keywords": [
+    "ip",
+    "ipv4",
+    "ipv6",
+    "cidr",
+    "subnet",
+    "network",
+    "address",
+    "validate",
+    "parse",
+    "regex",
+    "private",
+    "range",
+    "sort"
+  ],
+  "sideEffects": false,
+  "devDependencies": {
+    "@types/bun": "^1.3.11",
+    "ipaddr.js": "^2.3.0",
+    "mitata": "^1.0.34",
+    "typescript": "^6.0.2"
+  }
+}
